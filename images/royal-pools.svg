@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#202c3b"/>
+<g font-family="Arial, sans-serif" fill="#f5f2e9">
+<text x="32" y="40" font-size="17" letter-spacing="3" fill="#dfbf79">THE ROYAL POOLS</text>
+<text x="32" y="70" font-size="15">Four plates. Two rotations. One shared center.</text>
+
+<g fill="none" stroke="#dfbf79" stroke-width="2">
+<path d="M150 150 L320 270 L150 360 M490 150 L320 270 L490 360" stroke-dasharray="7 7"/>
+<circle cx="150" cy="150" r="43"/><circle cx="490" cy="150" r="43"/>
+<circle cx="150" cy="360" r="43"/><circle cx="490" cy="360" r="43"/>
+<circle cx="320" cy="270" r="65"/><circle cx="320" cy="270" r="56"/>
+</g>
+<g text-anchor="middle" font-size="18">
+<text x="150" y="157">LEFT 1</text><text x="490" y="157">RIGHT 1</text>
+<text x="150" y="367">LEFT 2</text><text x="490" y="367">RIGHT 2</text>
+<text x="320" y="264" fill="#dfbf79">REFRESH</text><text x="320" y="287" font-size="14">Protection</text>
+<text x="150" y="229" font-size="15">One team of three</text>
+<text x="490" y="229" font-size="15">One team of three</text>
+<text x="320" y="417" font-size="15">Relieve a plate holder before they leave.</text>
+</g>
+<text x="32" y="455" font-size="13" fill="#dfbf79">FIELD SCHEMATIC · NOT TO SCALE</text>
+</g></svg>
