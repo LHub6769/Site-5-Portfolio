@@ -41,12 +41,8 @@
       <section class="report" aria-labelledby="build-heading">
         <h2 id="build-heading">How I built this</h2>
         <p>
-          I used ChatGPT to help build a six-page portfolio with semantic HTML
-          and one shared stylesheet. I put the four projects in course order
-          and gave each one a page for what I built, what I learned, and a
-          link to the published site. I corrected the first project to
-          describe it as my About Me page and grouped the build details
-          under “What I built” on each project page.
+          I used an AI Assistant (ChatGPT) to help build Site 5 which is my Portfolio for the four websites I have created during this class. I specified semantic HTML, one shared stylesheet, no JavaScript or frameworks, WCAG AA text contrast, meaningful alt text, working navigation between all the pages, no divs, font stack, readable measure, sensible scale, and no placeholder text. The assistant drafted the pages. I edited all the text on every webpage to explain what I built and what I learned. The six pages share one stylesheet and include a home page, a page for each website, and a verification log. I checked the html code by reading it carefully and viewed the website on VS Code's Live Server. I also asked the assistant to help me link the Template B verification log to my website, edited the text, and added screenshots of all the checked webpages from the W3C Validator and WAVE.
+
         </p>
       </section>
 
@@ -63,19 +59,19 @@
           </thead>
           <tbody>
             <tr>
-              <td>All six pages and the shared stylesheet passed validation.</td>
-              <td>Nu HTML Checker reported zero errors.</td>
-              <td>The markup and stylesheet passed the final check.</td>
+              <td>Regarding the W3C Validator, the retail storefront page had an error as I had written some words of code in my "What I learned" paragraph to explain what I learned. </td>
+              <td>I found this during the W3C Validator check.</td>
+              <td>I corrected the code with ChatGPT's help in the html and was able to keep the bracketed words unchanged on the webpage.</td>
             </tr>
             <tr>
-              <td>All six pages passed the automated accessibility scan at both widths.</td>
-              <td>axe-core ran in Chromium at 375px and 1280px.</td>
-              <td>I kept the accessible navigation and checked that the log fit at 375px.</td>
+              <td>After I fixed the error above, the W3C Validator found no errors or warnings.</td>
+              <td>I checked each of the six pages with the W3C.</td>
+              <td>All six pages passed the recheck with zero errors and warnings.</td>
             </tr>
             <tr>
-              <td>All four original sites opened. The buttons could be clearer about where they led.</td>
-              <td>I opened each Neocities destination and matched its page title to the project.</td>
-              <td>I added “on Neocities” to each button so visitors know it opens the original project.</td>
+              <td>Regarding the accessibility checker, the WAVE scans reported zero errors and zero contrast errors. It flagged redundant links.</td>
+              <td>WAVE showed an alert for a redundant link on each page.</td>
+              <td>As the pages all passed with only minor alerts, I did not make any changes.</td>
             </tr>
           </tbody>
         </table>
